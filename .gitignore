@@ -1,3 +1,4 @@
 tmp/
+claude-tests/
 output/
 **/*.log
